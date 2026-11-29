@@ -1,0 +1,98 @@
+{
+  "beds": 2,
+  "reworkSlots": 1,
+  "requests": {
+    "A": {
+      "mass": [
+        8,
+        10
+      ],
+      "label": "S"
+    },
+    "B": {
+      "mass": [
+        8,
+        10
+      ],
+      "label": "T"
+    }
+  },
+  "events": [
+    [
+      "seal",
+      "A",
+      1
+    ],
+    [
+      "scan",
+      "A",
+      1,
+      "S"
+    ],
+    [
+      "weigh",
+      "A",
+      2,
+      9
+    ],
+    [
+      "seal",
+      "B",
+      2
+    ],
+    [
+      "scan",
+      "B",
+      2,
+      "T"
+    ],
+    [
+      "weigh",
+      "B",
+      2,
+      10
+    ],
+    [
+      "collect",
+      "A",
+      "recycle"
+    ],
+    [
+      "reworkAsk",
+      "A"
+    ],
+    [
+      "confirmed",
+      "recycle",
+      "A"
+    ],
+    [
+      "offer",
+      "B"
+    ]
+  ],
+  "control": {
+    "sameLabelWrongInstall": [
+      "scan",
+      "A",
+      2,
+      "S"
+    ],
+    "onsiteA": [
+      [
+        "weigh",
+        "A",
+        1,
+        9
+      ],
+      [
+        "reworkAsk",
+        "A"
+      ]
+    ]
+  },
+  "currentSite": {
+    "A": "station",
+    "B": "station"
+  }
+}
